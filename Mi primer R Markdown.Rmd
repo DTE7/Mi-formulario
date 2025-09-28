@@ -1,0 +1,57 @@
+---
+title: "Mi primer documento con matemáticas"
+author: "David T"
+date: "2025-09-23"
+output: html_document
+toc: true
+toc_float: true
+theme: journal
+highlight: zenburn
+---
+# Introducción
+Este es mi primer documento R Markdowm que combina texto y matemáticas.
+
+## Conceptos básicos
+R Markdowm permite escribir documentos técnicos de forma sencilla.
+
+### Matemáticas básicas
+Aquí comenzaremos con ecuaciones simples
+
+---
+## Aritmética Básica
+
+### Operaciones simples
+La suma $a + b = c$ se escribe en línea.
+
+Para destacar una ecuación:
+$$a + b = c$$
+Fracciones
+Una fracción simple: $\frac{1}{2}$
+$\dfrac{1}{2}$
+
+Fracción compleja: 
+$$\frac{x + y}{z + w} = \frac{\text{numerador}}{\text{denominador}}$$
+
+Potencias y raíces
+- Cuadrado: $x^2$
+-Cubo: $x^3$
+-Raíz: $\sqrt{x}$
+-Raíz cúbica: $\sqrt[3]{x}$
+
+Ejemplo:  La fórmula de la distancia euclidiana es:
+$$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
+Área de rectángulo: $b * h = a$
+
+El área de un rectángulo es el espacio que cubre su superficie y se calcula multiplicando su base (o longitud) por su altura (o ancho). 
+
+
+Matrices: se utiliza la herramienta de Latex editor
+
+$\begin{vmatrix}
+5 & 10 &  \\
+8 & 6 &  \\
+6 & 0 &  \\
+1 & 51 & 
+\end{vmatrix}$
+
+
